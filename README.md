@@ -1,6 +1,22 @@
-# mini-GPT: A Transformer Built From Scratch
+<h1 align="center">mini-GPT</h1>
 
-A GPT-style, decoder-only transformer implemented from scratch in PyTorch and trained on character level Shakespeare no `nn.Transformer`, no shortcuts. Built incrementally, layer by layer, to actually understand what's happening at every step instead of just calling a library.
+<p align="center">
+  <strong>A GPT-style language model, built layer by layer.</strong><br>
+  A 2.69M-parameter decoder-only Transformer in PyTorch, trained to generate character-level Shakespearean text.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sami210105/mini-gpt/blob/main/generate.py"><img src="assets/badge-python.png" height="20" alt="Python"></a>
+  <a href="https://github.com/Sami210105/mini-gpt/blob/main/mini_gpt.py"><img src="assets/badge-pytorch.png" height="20" alt="PyTorch"></a>
+  <a href="https://github.com/Sami210105/mini-gpt/blob/main/transformer_block.py"><img src="assets/badge-transformer.png" height="20" alt="Decoder-only Transformer"></a>
+  <a href="https://github.com/Sami210105/mini-gpt/blob/main/train.py"><img src="assets/badge-parameters.png" height="20" alt="2.69 million parameters"></a>
+</p>
+
+<p align="center">
+  <img src="assets/demo.gif" width="900" alt="Mini-GPT loads the trained checkpoint, accepts the ROMEO prompt, and generates Shakespearean text in the terminal.">
+</p>
+
+<p align="center"><sub>Actual CPU inference using the supplied checkpoint. Tensor-shape logs omitted; timing edited for brevity.</sub></p>
 
 ## Architecture
 
