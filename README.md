@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme/banner.svg" width="100%" alt="mini-GPT — a decoder-only Transformer built layer by layer">
+</p>
+
 <h1 align="center">mini-GPT</h1>
 
 <p align="center">
@@ -6,10 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sami210105/mini-gpt/blob/main/generate.py"><img src="assets/badge-python.png" height="20" alt="Python"></a>
-  <a href="https://github.com/Sami210105/mini-gpt/blob/main/mini_gpt.py"><img src="assets/badge-pytorch.png" height="20" alt="PyTorch"></a>
-  <a href="https://github.com/Sami210105/mini-gpt/blob/main/transformer_block.py"><img src="assets/badge-transformer.png" height="20" alt="Decoder-only Transformer"></a>
-  <a href="https://github.com/Sami210105/mini-gpt/blob/main/train.py"><img src="assets/badge-parameters.png" height="20" alt="2.69 million parameters"></a>
+  <a href="https://github.com/Sami210105/mini-gpt/blob/main/generate.py"><img src="assets/readme/badge-python.svg" height="30" alt="Python"></a>
+  <a href="https://github.com/Sami210105/mini-gpt/blob/main/mini_gpt.py"><img src="assets/readme/badge-pytorch.svg" height="30" alt="PyTorch"></a>
+  <a href="https://github.com/Sami210105/mini-gpt/blob/main/transformer_block.py"><img src="assets/readme/badge-transformer.svg" height="30" alt="Decoder-only Transformer"></a>
+  <a href="https://github.com/Sami210105/mini-gpt/blob/main/train.py"><img src="assets/readme/badge-parameters.svg" height="30" alt="2.69 million parameters"></a>
+</p>
+
+<p align="center">
+  <a href="#architecture">Architecture</a> ·
+  <a href="#project-structure">Project structure</a> ·
+  <a href="#model-config-as-trained">Model config</a> ·
+  <a href="#training">Training</a>
 </p>
 
 <p align="center">
@@ -18,11 +29,20 @@
 
 <p align="center"><sub>Actual CPU inference using the supplied checkpoint. Tensor-shape logs omitted; timing edited for brevity.</sub></p>
 
-## Architecture
+<img src="assets/readme/divider.svg" width="100%" alt="">
 
-<div align="center">
-  <img width="700" alt="image" src="https://github.com/user-attachments/assets/e3f3dc39-af47-4859-b35c-db093ec999f8" />
-</div>
+## Architecture<img src="assets/readme/accent.svg" width="33" height="24" alt="">
+
+<img src="assets/readme/architecture.svg" width="100%" alt="Character token IDs flow through embeddings, sinusoidal positional encoding, six decoder blocks, final LayerNorm and an LM head. Each block contains causal multi-head attention, a feedforward network and two residual Add and Norm steps.">
+
+<details>
+<summary>Original architecture reference</summary>
+
+<p align="center">
+  <img width="700" alt="Original transformer architecture reference" src="https://github.com/user-attachments/assets/e3f3dc39-af47-4859-b35c-db093ec999f8" />
+</p>
+
+</details>
 
 Standard decoder-only (GPT-style) transformer:
 
@@ -35,7 +55,9 @@ Each transformer block:
 x → multi-head self-attention (causal) → Add & Norm → feedforward → Add & Norm
 ```
 
-## Project structure
+<img src="assets/readme/divider.svg" width="100%" alt="">
+
+## Project structure<img src="assets/readme/accent.svg" width="33" height="24" alt="">
 
 Built incrementally, one component at a time:
 
@@ -53,11 +75,15 @@ Built incrementally, one component at a time:
 
 A notable design choice: `MultiHeadAttention` takes a `causal` flag rather than hardcoding masking, so the same module could be reused for an encoder later.
 
-## Dataset
+<img src="assets/readme/divider.svg" width="100%" alt="">
 
-Character-level tokenization on the [tiny Shakespeare](https://github.com/karpathy/char-rnn) corpus no tokenizer library, ~65-character vocabulary, easy to reason about end-to-end.
+## Dataset<img src="assets/readme/accent.svg" width="33" height="24" alt="">
 
-## Model config (as trained)
+Character-level tokenization on the [tiny Shakespeare](https://github.com/karpathy/char-rnn) corpus — no tokenizer library, ~65-character vocabulary, easy to reason about end-to-end.
+
+<img src="assets/readme/divider.svg" width="100%" alt="">
+
+## Model config (as trained)<img src="assets/readme/accent.svg" width="33" height="24" alt="">
 
 | Hyperparameter | Value |
 |---|---|
@@ -71,6 +97,15 @@ Character-level tokenization on the [tiny Shakespeare](https://github.com/karpat
 | `learning_rate` | 3e-4 |
 | Parameters | 2,694,593 |
 
-## Training
+<img src="assets/readme/divider.svg" width="100%" alt="">
 
-<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/6a490291-0e96-44d4-b18a-20e352c39faa" />
+## Training<img src="assets/readme/accent.svg" width="33" height="24" alt="">
+
+<img width="400" height="auto" alt="Original training screenshot" src="https://github.com/user-attachments/assets/6a490291-0e96-44d4-b18a-20e352c39faa" />
+
+<img src="assets/readme/divider.svg" width="100%" alt="">
+
+<p align="center">
+  <img src="assets/readme/accent.svg" width="33" height="24" alt=""><br>
+  <strong>Built layer by layer by <a href="https://github.com/Sami210105">Sami210105</a>.</strong>
+</p>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+<title id="title">mini-GPT — a GPT-style language model built layer by layer</title>
+<desc id="desc">A charcoal and mint banner with an illustrated decoder stack and triangular causal attention mask.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151e"/><stop offset="1" stop-color="#20283a"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#93e6bb"/><stop offset="1" stop-color="#8e9dff"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#90a0b3" stroke-opacity=".09" fill="none"/></pattern>
+ <clipPath id="clip"><rect width="1440" height="480" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1440" height="480" fill="url(#bg)"/>
+<rect x="715" width="725" height="480" fill="url(#grid)"/>
+<rect x="2" y="2" width="1436" height="476" rx="24" fill="none" stroke="#354154" stroke-width="3"/>
+<path d="M80 395H1360" stroke="#354154" stroke-width="1.5"/>
+<rect x="80" y="395" width="1280" height="4" rx="2" fill="url(#accent)" opacity=".9"/>
+<g font-family="DejaVu Sans Mono,monospace">
+ <text x="84" y="110" font-size="24" font-weight="700" fill="#93e6bb">&gt;_</text>
+ <text x="83" y="218" font-size="110" font-weight="700" fill="#eef3fa" letter-spacing="-7">mini<tspan fill="#93e6bb">-GPT</tspan></text>
+ <text x="87" y="276" font-size="25" fill="#c7d1df">A Transformer, built layer by layer.</text>
+ <text x="87" y="344" font-size="17" font-weight="700" fill="#8e9dff">2.69M PARAMETERS</text>
+ <circle cx="282" cy="338" r="3" fill="#627086"/>
+ <text x="302" y="344" font-size="17" fill="#aebdcd">CHARACTER-LEVEL LANGUAGE MODEL</text>
+ <text x="87" y="436" font-size="16" fill="#8191a5">PyTorch  /  decoder-only  /  Shakespearean text</text>
+</g>
+<g transform="translate(744 50)">
+ <rect x="0" y="0" width="613" height="316" rx="20" fill="#171d27" stroke="#414e64" stroke-width="1.5"/>
+ <rect x="0" y="0" width="613" height="46" rx="20" fill="#252d3a"/><rect y="27" width="613" height="19" fill="#252d3a"/>
+ <g fill="#93e6bb"><circle cx="26" cy="23" r="4"/><circle cx="43" cy="23" r="4" opacity=".6"/><circle cx="60" cy="23" r="4" opacity=".3"/></g>
+ <text x="83" y="29" fill="#c2cbda" font-family="DejaVu Sans Mono,monospace" font-size="14">decoder architecture</text>
+ <g font-family="DejaVu Sans Mono,monospace" font-size="16">
+  <rect x="35" y="70" width="223" height="40" rx="7" fill="#1c2634" stroke="#74839a"/>
+  <text x="146.5" y="95" text-anchor="middle" fill="#d8e1ec">token embeddings</text>
+  <path d="M147 110v16m-5-5 5 5 5-5" stroke="#93e6bb" stroke-width="2" fill="none"/>
+  <rect x="45" y="134" width="203" height="58" rx="8" fill="#222b46" stroke="#646fbb"/>
+  <rect x="40" y="140" width="213" height="58" rx="8" fill="#252e48" stroke="#7584d9"/>
+  <rect x="35" y="147" width="223" height="58" rx="8" fill="#293251" stroke="#8e9dff" stroke-width="2"/>
+  <text x="146.5" y="173" text-anchor="middle" fill="#e0e4ff" font-weight="700">decoder block ×6</text>
+  <text x="146.5" y="191" text-anchor="middle" fill="#b2bdec" font-size="13">attention + FFN</text>
+  <path d="M147 205v17m-5-5 5 5 5-5" stroke="#93e6bb" stroke-width="2" fill="none"/>
+  <rect x="35" y="232" width="223" height="42" rx="7" fill="#1c302b" stroke="#93e6bb"/>
+  <text x="146.5" y="258" text-anchor="middle" fill="#a8ebc7">next-token logits</text>
+  <path d="M270 176h53" stroke="#8e9dff" stroke-dasharray="4 5" stroke-width="2"/>
+  <text x="449" y="84" text-anchor="middle" fill="#b2bdec" font-size="14">CAUSAL MASK</text>
+  <g transform="translate(369 100)">
+   <rect width="160" height="160" rx="8" fill="#111722" stroke="#364357"/>
+   <g stroke="#111722" stroke-width="2">
+    <path d="M8 8h30v30H8z M8 46h30v30H8z M46 46h30v30H46z M8 84h30v30H8z M46 84h30v30H46z M84 84h30v30H84z M8 122h30v30H8z M46 122h30v30H46z M84 122h30v30H84z M122 122h30v30H122z" fill="#93e6bb"/>
+    <path d="M46 8h30v30H46z M84 8h30v30H84z M122 8h30v30H122z M84 46h30v30H84z M122 46h30v30H122z M122 84h30v30H122z" fill="#30394c"/>
+   </g>
+  </g>
+ </g>
+</g>
+</g></svg>

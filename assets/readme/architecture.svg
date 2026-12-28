@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Mini-GPT decoder-only Transformer architecture</title>
+<desc id="desc">Character tokens go through token embeddings and sinusoidal positional encoding, six decoder blocks, final layer normalization and an LM head. Each decoder block has causal multihead self-attention and residual Add and Norm, followed by a feedforward network and residual Add and Norm. Logits drive autoregressive character sampling.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151e"/><stop offset="1" stop-color="#20283a"/></linearGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#93e6bb"/></marker></defs>
+<rect x="1" y="1" width="1198" height="428" rx="20" fill="url(#bg)" stroke="#46546a" stroke-width="2"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="28" y="42" font-size="24" font-weight="700" fill="#eef3fa">Character-level decoder</text>
+<text x="1170" y="42" text-anchor="end" font-size="15" fill="#93e6bb" font-family="DejaVu Sans Mono,monospace">6 layers  /  6 heads  /  128 context</text>
+<g font-size="16" text-anchor="middle">
+<rect x="27" y="76" width="158" height="92" rx="12" fill="#1e2836" stroke="#93e6bb"/>
+<text x="106" y="111" font-weight="700" fill="#eef3fa">Char tokens</text><text x="106" y="137" fill="#aebdcd" font-size="14">Input IDs</text>
+<rect x="217" y="76" width="195" height="92" rx="12" fill="#1e2836" stroke="#93e6bb"/>
+<text x="314.5" y="103" font-weight="700" fill="#eef3fa">Token embedding</text><text x="314.5" y="127" fill="#aebdcd" font-size="14">+ sinusoidal</text><text x="314.5" y="148" fill="#aebdcd" font-size="14">position encoding</text>
+<rect x="444" y="76" width="200" height="92" rx="12" fill="#2b3455" stroke="#8e9dff" stroke-width="2"/>
+<text x="544" y="111" font-weight="700" fill="#e0e4ff">Decoder blocks ×6</text><text x="544" y="137" fill="#b2bdec" font-size="14">192 hidden size</text>
+<rect x="676" y="76" width="175" height="92" rx="12" fill="#1e2836" stroke="#93e6bb"/>
+<text x="763.5" y="111" font-weight="700" fill="#eef3fa">LayerNorm</text><text x="763.5" y="137" fill="#aebdcd" font-size="14">Final norm</text>
+<rect x="883" y="76" width="290" height="92" rx="12" fill="#1c302b" stroke="#93e6bb"/>
+<text x="1028" y="111" font-weight="700" fill="#eef3fa">Linear LM head</text><text x="1028" y="137" fill="#a8ebc7" font-size="14">Vocabulary logits → sample</text>
+</g>
+<g stroke="#93e6bb" stroke-width="2" marker-end="url(#arrow)">
+<path d="M189 122h24"/><path d="M416 122h24"/><path d="M648 122h24"/><path d="M855 122h24"/>
+</g>
+<path d="M544 172v28" stroke="#8e9dff" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="27" y="207" width="1146" height="190" rx="15" fill="#171e2a" stroke="#6877b1" stroke-width="1.5"/>
+<text x="48" y="239" fill="#b2bdec" font-size="17" font-weight="700">Inside each decoder block</text>
+<g font-size="16" text-anchor="middle">
+<rect x="48" y="263" width="292" height="74" rx="10" fill="#2b3455" stroke="#8e9dff"/>
+<text x="194" y="293" fill="#eef3fa" font-weight="700">Causal multi-head attention</text><text x="194" y="316" fill="#b2bdec" font-size="14">Q, K, V  •  masked self-attention</text>
+<rect x="373" y="263" width="168" height="74" rx="10" fill="#26313b" stroke="#93e6bb"/>
+<text x="457" y="307" fill="#eef3fa" font-weight="700">Add &amp; Norm</text>
+<rect x="574" y="263" width="260" height="74" rx="10" fill="#2b3455" stroke="#8e9dff"/>
+<text x="704" y="293" fill="#eef3fa" font-weight="700">Feedforward</text><text x="704" y="316" fill="#b2bdec" font-size="14">192 → 768 → 192</text>
+<rect x="867" y="263" width="285" height="74" rx="10" fill="#26313b" stroke="#93e6bb"/>
+<text x="1009.5" y="307" fill="#eef3fa" font-weight="700">Add &amp; Norm</text>
+</g>
+<g stroke="#93e6bb" stroke-width="2" marker-end="url(#arrow)" fill="none">
+<path d="M344 300h25"/><path d="M545 300h25"/><path d="M838 300h25"/>
+<path d="M48 300H38V367H457V341"/><path d="M560 300V367H1009V341"/>
+</g>
+<text x="249" y="386" text-anchor="middle" font-size="13" fill="#a8ebc7">residual connection</text><text x="785" y="386" text-anchor="middle" font-size="13" fill="#a8ebc7">residual connection</text>
+</g></svg>
